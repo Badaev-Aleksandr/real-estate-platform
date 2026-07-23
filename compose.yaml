@@ -1,0 +1,15 @@
+services:
+  property-db:
+    image: postgres:17-alpine
+    container_name: property-db
+    environment:
+      POSTGRES_DB: property_db
+      POSTGRES_USER: property_user
+      POSTGRES_PASSWORD: property_password
+    ports:
+      - "5432:5432"
+    volumes:
+      - property-db-data:/var/lib/postgresql/data
+
+volumes:
+  property-db-data:
