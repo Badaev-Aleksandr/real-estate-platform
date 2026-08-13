@@ -1,6 +1,6 @@
 services:
   property-db:
-    image: postgres:17-alpine
+    image: postgres:17.10-alpine3.24
     container_name: property-db
     environment:
       POSTGRES_DB: property_db
